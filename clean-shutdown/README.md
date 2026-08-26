@@ -9,3 +9,21 @@ This utility installs a systemd service that ensures a clean shutdown of the Kub
 It also installs an override to run a script on k3s start. This script:
 * Checks for the `un-cordon` flag written by the shutdown procedure
 * If found, un-cordons the node to allow workloads to resume automatically
+
+## Quick Start
+
+### One line download and install
+You can download and install this utility on your Raspberry Pi by running the following command
+
+```bash
+curl https://raw.githubusercontent.com/willjones9/k3s-rpi-utils/main/clean-shutdown/install.sh | sudo /bin/bash
+```
+
+### Alternative installation method
+If you don't trust the `curl | sudo bash` method, you can also clone the repository locally
+
+```bash
+git clone https://github.com/willjones9/k3s-rpi-utils.git
+cd k3s-rpi-utils/clean-shutdown
+sudo install.sh --skip-download
+```
