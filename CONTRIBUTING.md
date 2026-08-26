@@ -30,6 +30,21 @@ This adds a `Signed-off-by` line to your commit message. PRs with unsigned commi
 
 Note: commit *signing* (above) and *sign-off* are different things and both are required — signing proves the commit came from you, sign-off is the legal attestation about your right to contribute the code.
 
+## License headers
+
+New source files should include an [SPDX license identifier](https://spdx.dev/) as a comment near the top of the file:
+
+```
+# SPDX-License-Identifier: Apache-2.0
+```
+
+For scripts with a shebang line, put it right after the shebang:
+
+```bash
+#!/usr/bin/env bash
+# SPDX-License-Identifier: Apache-2.0
+```
+
 ## AI-generated contributions
 
 AI-assisted code is welcome, but you're responsible for anything you submit, whether you wrote it yourself or generated it with a tool. That means checking it works, checking it doesn't lift someone else's copyrighted code or an incompatible license, and understanding what it does before you submit it. Please note in your PR description if a significant portion of a contribution was AI-generated.
